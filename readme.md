@@ -53,7 +53,7 @@
 | 项目 | 简介 | 技术栈 |
 | --- | --- | --- |
 | [🎥 ai_stream_pipeline](https://github.com/FakeItUtillMakeIt/ai_stream_pipeline) | 模块化 AI 视频流框架：DAG 节点图 + HTTP API 动态构建管道，支持 x86 CUDA/TensorRT 与 RKNN/Ascend/地平线多后端，附可视化管道编辑器与 VLM 告警闸门 | `C++17` `CUDA` `TensorRT` `RKNN` |
-| [📡 lidar_detection_pipeline](https://github.com/FakeItUtillMakeIt/lidar_detection_pipeline) | 激光雷达/视觉融合感知流水线：PointPillars 检测 + FlashOCC/SSC-RS 语义占用 + OC-SORT 跟踪 + 轨迹预测 + A* 时空规划，支持高斯自由视角回放 | `C++17` `TensorRT` `PCL` |
+| [📡 autonomous-driving-stack](https://github.com/FakeItUtillMakeIt/autonomous-driving-stack) | 激光雷达/视觉融合感知流水线：PointPillars 检测 + FlashOCC/SSC-RS 语义占用 + OC-SORT 跟踪 + 轨迹预测 + A* 时空规划，支持高斯自由视角回放 | `C++17` `TensorRT` `PCL` |
 | [🎙️ chat_with_llm_local](https://github.com/FakeItUtillMakeIt/chat_with_llm_local) | LLM + MCP 本地语音助手：FunASR + ChatTTS 全离线、流式对话 + 随时打断、情绪匹配语气，接入企业微信 / Telegram | `Python` `FunASR` `ChatTTS` `MCP` |
 
 ## 📊 GitHub 统计
